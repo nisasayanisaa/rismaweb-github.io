@@ -1,0 +1,359 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>GlowBeauty - Makeup Store</title>
+
+  <!-- Bootstrap CDN -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+
+  <!-- Bootstrap Icon -->
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.1/font/bootstrap-icons.css">
+
+  <style>
+    :root{
+      --accent:#FFD2C8;   
+      --accent-2:#FFF1EE; 
+      --text:#2B2B2B;
+      --muted:#6B6B6B;
+    }
+
+    body{
+      font-family: system-ui, Arial;
+      background: linear-gradient(180deg,#FFF,#FFE7E3);
+      color:var(--text);
+    }
+
+    header{
+      background:#FFE8E4;
+      position: sticky;
+      top: 0;
+      z-index: 1000;
+    }
+
+    html{ scroll-padding-top: 90px; }
+
+    .brand{font-weight:700}
+    .product-card img{height:200px; object-fit:cover; border-radius:10px;}
+    .price{font-weight:700; color:black;}
+    .btn-buy{background:black; border:0;}
+    .hero-img{max-height:320px; object-fit:cover; border-radius:12px;}
+
+    .floating-bg {
+      position:absolute; inset:0;
+      background: radial-gradient(circle at 20% 30%, rgba(255,200,200,0.5), transparent 60%),
+                  radial-gradient(circle at 80% 70%, rgba(255,160,150,0.4), transparent 60%);
+      z-index:-1;
+      animation:move 6s ease-in-out infinite alternate;
+    }
+    @keyframes move {from{transform:translateY(0);} to{transform:translateY(35px);} }
+  </style>
+</head>
+
+<body>
+
+<!-- NAVBAR -->
+<header class="py-3">
+  <div class="container d-flex justify-content-between align-items-center">
+
+    <a href="#" class="d-flex align-items-center text-decoration-none">
+      <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR_G5aGGKt6Mo1fwyLO_MNHgIJMsAPM6ON967-yAjZEqteSQHJl_TaoSG7kKjPRnoRjq98&usqp=CAU"
+           class="rounded-circle me-2"
+           width="40" height="40">
+      <div>
+        <div class="brand fw-bold">RismaBeauty Makeup Store</div>
+        <small class="text-muted">Kosmetik lokal berkualitas</small>
+      </div>
+    </a>
+
+    <nav class="nav">
+      <a class="nav-link" href="#home">Beranda</a>
+      <a class="nav-link" href="#products">Produk</a>
+      <a class="nav-link" href="#about">Tentang Penjual</a>
+      <a class="nav-link" href="#contact">Kontak</a>
+    </nav>
+
+  </div>
+</header>
+
+<!-- HERO -->
+<section class="text-center py-5 position-relative overflow-hidden" 
+style="background:linear-gradient(135deg,#FFD6CC,#FFECEF);">
+  
+  <div class="container position-relative" style="z-index:2">
+      <h1 class="display-3 fw-bold text-dark mb-3">💄 Glow Up Your Makeup 💋</h1>
+      <p class="lead text-muted mb-4">
+        Temukan rangkaian makeup terbaik untuk tampil flawless setiap hari.
+      </p>
+      <div class="d-flex justify-content-center gap-3">
+        <a href="#products" class="btn btn-primary btn-lg rounded-pill shadow">✨ Lihat Produk</a>
+      </div>
+  </div>
+
+  <div class="floating-bg"></div>
+</section>
+
+<!-- BERANDA -->
+<section id="home" class="py-5">
+  <div class="container">
+    <div class="row align-items-center g-4">
+      <div class="col-lg-6">
+        <h1 class="mb-3">Makeup Lokal Pilihan Terbaik</h1>
+        <p class="lead text-muted">
+          Produk makeup premium dengan tekstur halus, warna pigmented, dan aman untuk kulit.
+        </p>
+        <ul class="list-unstyled">
+          <li>✔ Pigment tinggi & tahan lama</li>
+          <li>✔ Aman untuk semua jenis kulit</li>
+          <li>✔ Harga terjangkau kualitas premium</li>
+        </ul>
+        <a href="#products" class="btn btn-buy btn-lg text-white mt-3">Lihat Produk</a>
+      </div>
+      <div class="col-lg-6"></div>
+    </div>
+  </div>
+</section>
+
+<!-- PRODUK -->
+<section id="products" class="py-5">
+  <div class="container">
+    <h2 class="h3 mb-4">Produk Makeup Terbaru</h2>
+
+    <div class="row g-4">
+
+      <!-- Semua produk tetap sama — tidak aku ubah -->
+      <!-- PRODUCT 1 -->
+      <div class="col-md-4">
+        <div class="card product-card shadow-sm">
+          <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRK8efZIr_r1TMsHfVR5fVGb_thFI3Ramhobw&s" alt="">
+          <div class="card-body">
+            <h5>Foundation</h5>
+            <p class="text-muted small">Hasil matte halus, menutup noda tanpa crack.</p>
+
+            <div class="d-flex justify-content-between">
+              <div>
+                <div class="price">Rp145.112</div>
+                <small>33 ml</small>
+              </div>
+              <a class="btn btn-buy btn-sm text-white">Beli</a>
+            </div>
+
+          </div>
+        </div>
+      </div>
+
+      <!-- PRODUCT 2 -->
+      <div class="col-md-4">
+        <div class="card product-card shadow-sm">
+          <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSJWkVeWAKf0bwt3m_A8gczFU-vBRtGZXZtyw&s" alt="">
+          <div class="card-body">
+            <h5>Lipstik</h5>
+            <p class="text-muted small">Tekstur ringan, warna glossy tahan lama.</p>
+            <div class="d-flex justify-content-between">
+              <div>
+                <div class="price">Rp125.840</div>
+                <small>7 ml</small>
+              </div>
+              <a class="btn btn-buy btn-sm text-white">Beli</a>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- PRODUCT 3 -->
+      <div class="col-md-4">
+        <div class="card product-card shadow-sm">
+          <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQMy7wZzt7sgy2fLPZ1-S0aGKcPskf5d0rWpA&s" alt="">
+          <div class="card-body">
+            <h5>Eyeshadow</h5>
+            <p class="text-muted small">3 warna matte, super pigmented.</p>
+            <div class="d-flex justify-content-between">
+              <div>
+                <div class="price">Rp200.649</div>
+                <small>Palette</small>
+              </div>
+              <a class="btn btn-buy btn-sm text-white">Beli</a>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- PRODUCT 4 -->
+      <div class="col-md-4">
+        <div class="card product-card shadow-sm">
+          <img src="https://images.tokopedia.net/img/cache/700/hDjmkQ/2025/4/9/53acb5bb-0aa6-4f9a-9858-f370883ce9ab.jpg" alt="">
+          <div class="card-body">
+            <h5>Maskara</h5>
+            <p class="text-muted small">membuat bulu mata jadi lentik</p>
+            <div class="d-flex justify-content-between">
+              <div>
+                <div class="price">Rp123.200</div>
+                <small>9ml</small>
+              </div>
+              <a class="btn btn-buy btn-sm text-white">Beli</a>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- PRODUCT 5 -->
+      <div class="col-md-4">
+        <div class="card product-card shadow-sm">
+          <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTplWE3JQVibF8KBEmHc5Qx0GacDSG-TAZsGg&s" alt="">
+          <div class="card-body">
+            <h5>Loose Powder</h5>
+            <p class="text-muted small">membuat make up menjadi flowles</p>
+            <div class="d-flex justify-content-between">
+              <div>
+                <div class="price">Rp139.040</div>
+                <small>35gr</small>
+              </div>
+              <a class="btn btn-buy btn-sm text-white">Beli</a>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- PRODUCT 6 -->
+      <div class="col-md-4">
+        <div class="card product-card shadow-sm">
+          <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTnzzTA4n-6FAaJhGQ7lm1dUXLLRGaUpnomQg&s" alt="">
+          <div class="card-body">
+            <h5>Eyeliner</h5>
+            <p class="text-muted small">membuat mata menjadi indah</p>
+            <div class="d-flex justify-content-between">
+              <div>
+                <div class="price">Rp124.000</div>
+                <small>1,2gr</small>
+              </div>
+              <a class="btn btn-buy btn-sm text-white">Beli</a>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- PRODUCT 7 -->
+      <div class="col-md-4">
+        <div class="card product-card shadow-sm">
+          <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTfyKZp0_VkpgqKNSMG0wepkoz-jh2sp7X5hg&s" alt="">
+          <div class="card-body">
+            <h5>Setting Spray</h5>
+            <p class="text-muted small">mengunci make up</p>
+            <div class="d-flex justify-content-between">
+              <div>
+                <div class="price">Rp95.000</div>
+                <small>50ml</small>
+              </div>
+              <a class="btn btn-buy btn-sm text-white">Beli</a>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- PRODUCT 8 -->
+      <div class="col-md-4">
+        <div class="card product-card shadow-sm">
+          <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRoi4SUC86T9H3pW1X6pqC9YtmYibYsUo2lKQ&s" alt="">
+          <div class="card-body">
+            <h5>Primer</h5>
+            <p class="text-muted small">melembabkan wajah</p>
+            <div class="d-flex justify-content-between">
+              <div>
+                <div class="price">Rp100.000</div>
+                <small>20ml</small>
+              </div>
+              <a class="btn btn-buy btn-sm text-white">Beli</a>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- PRODUCT 9 -->
+      <div class="col-md-4">
+        <div class="card product-card shadow-sm">
+          <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRQVY9hual_eKALYhm46v4Gs9A6PbEzZ9iMUg&s" alt="">
+          <div class="card-body">
+            <h5>Cushion</h5>
+            <p class="text-muted small">anti longsor dan tidak gampang oksidasi</p>
+            <div class="d-flex justify-content-between">
+              <div>
+                <div class="price">Rp128.000</div>
+                <small>15gr</small>
+              </div>
+              <a class="btn btn-buy btn-sm text-white">Beli</a>
+            </div>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- TESTIMONI -->
+<section class="py-5 bg-light">
+  <div class="container">
+    <h2 class="h4 text-center mb-4">Testimoni Pembeli</h2>
+
+    <div class="row g-3">
+      <div class="col-md-4">
+        <div class="p-3 bg-white rounded shadow-sm">
+          “Foundie-nya ringan tapi nutup! Cocok buat oily skin.”
+          <br><strong>- Dina</strong>
+        </div>
+      </div>
+
+      <div class="col-md-4">
+        <div class="p-3 bg-white rounded shadow-sm">
+          “Lipstik-nya gak bikin kering. Warnanya cakep banget.”
+          <br><strong>- Rara</strong>
+        </div>
+      </div>
+
+      <div class="col-md-4">
+        <div class="p-3 bg-white rounded shadow-sm">
+          “Eyeshadownya pigmented parah. Worth it!”
+          <br><strong>- Melisa</strong>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ABOUT -->
+<section id="about" class="py-5 bg-white border-top">
+  <div class="container">
+    <h2 class="h4 mb-3">Tentang Penjual</h2>
+
+    <div class="row g-4">
+      <div class="col-md-4 text-center">
+        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSKk2rD_EiwGg21WR8rNv61nPf2eJhTmATeCw&s" class="rounded-circle" width="180">
+      </div>
+
+      <div class="col-md-8">
+        <h3>Risma Putri</h3>
+        <p class="text-muted">Pengusaha lokal yang menjual produk makeup berkualitas sejak 2020.</p>
+        <p><b>Alamat:</b> Jl. Paleran</p>
+        <p><b>Produk:</b> Foundation, Eyeshadow, Lipstik, dan lainnya.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer id="contact" class="text-center text-blue mt-5" style="background:#FFE8E4;">
+  <div class="container py-4">
+
+    <h4 class="fw-bold mb-2">RismaBeauty</h4>
+    <p class="small mb-3">Toko Makeup Lokal Berkualitas & Terpercaya</p>
+
+    <div class="d-flex justify-content-center gap-3 mb-3">
+      <a href="#" class="text-blue fs-4"><i class="bi bi-instagram"></i></a>
+      <a href="#" class="text-blue fs-4"><i class="bi bi-whatsapp"></i></a>
+      <a href="#" class="text-blue fs-4"><i class="bi bi-tiktok"></i></a>
+    </div>
+
+    <p class="mb-1"><b>Email:</b> Rismabeauty@email.com</p>
+
+  </div>
+</footer>
